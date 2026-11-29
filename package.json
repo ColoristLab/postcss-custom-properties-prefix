@@ -61,9 +61,9 @@
     "postcss-value-parser": "^4.2.0"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@commitlint/types": "^21.2.3",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "@size-limit/preset-small-lib": "^14.3.0",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
