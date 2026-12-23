@@ -69,7 +69,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "@vitest/ui": "^5.1.2",
     "npm-run-all2": "^9.1.0",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.98.0",
     "postcss": "^8.5.35",
     "publint": "^0.3.25",
